@@ -1,0 +1,11 @@
+{
+  "expo": {
+    "name": "Akıllı Kampüs",
+    "slug": "akilli-kampus",
+    "version": "1.0.0",
+    "scheme": "akillikampus",
+    "plugins": [
+      "expo-router"
+    ]
+  }
+}
